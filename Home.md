@@ -26,16 +26,16 @@ Admin : il peut modifier, supprimer un compte ou en cas de perte de mot de passe
 
 ## Identifier les principales fonctionnalités
 
-Se connecter ou par API google
-Créer un compte 
-Réinitialiser son mot de passe
-Rentrer un produit dans la BDD
-Faire sortir le produit si l'utilisateur le demande
-Analyser le produit
-Rechercher un produit
-Détecter un produit non souhaiter
-Mettre un avis sur ce produit
-Géolocaliser le produit rechercher 
+* Se connecter ou par API google
+* Créer un compte 
+* Réinitialiser son mot de passe
+* Rentrer un produit dans la BDD
+* Faire sortir le produit si l'utilisateur le demande
+* Analyser le produit
+* Rechercher un produit
+* Détecter un produit non souhaiter
+* Mettre un avis sur ce produit
+* Géolocaliser le produit rechercher 
 
 
 A ajouter dans le "dashboard" du repistory. 
