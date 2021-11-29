@@ -36,6 +36,9 @@ Admin : il peut modifier, supprimer un compte ou en cas de perte de mot de passe
 * Détecter un produit non souhaiter
 * Mettre un avis sur ce produit
 * Géolocaliser le produit rechercher 
+* Créer un formulaire pour prendre contact
+* Conseiller nutrition
+* Rappelez des bonnes mesures d'hygiene alimentaire 5 fruits et légumes par jour
 
 
 A ajouter dans le "dashboard" du repistory. 
