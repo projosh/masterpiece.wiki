@@ -44,7 +44,7 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 > Détecter un produit non souhaiter<br/>
 > Mettre un avis sur ce produit<br/>
 > Géolocaliser le produit rechercher<br/> 
-> Contacter avec un formulaire pour prendre contact<br/>
+> Contacter l'admin avec un formulaire <br/>
 > Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour<br/>
 
 ### En tant que admin: 
