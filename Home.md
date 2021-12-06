@@ -27,6 +27,7 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 
 * Se connecter ou par API google
 * Créer un compte 
+* Visiter l'application
 * Réinitialiser son mot de passe
 * Rentrer un produit dans la BDD
 * Faire sortir le produit si l'utilisateur le demande
@@ -40,4 +41,4 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 * Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour
 
 
-A ajouter dans le "dashboard" du repistory. 
+<!--A ajouter dans le "dashboard" du repistory.--> 
