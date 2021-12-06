@@ -5,7 +5,7 @@ Identifier des produits pour des personnes qui
 ont un régime particulier ou une allergie. En tapant le nom du produits ou en utilisant les API de différents sources.
 Utile pour ceux qui ont un régime particulier ou allergique, les utilisateurs 
 seront aussi acteur puisqu'il pourront interagir avec une communauté et aider 
-à alimenter la source. 
+à alimenter la source. Tout en respectant l'environnement. 
 
 
 <!--Quoi (problème) pour qui (utilisateurs) comment (solution)
@@ -25,21 +25,26 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 
 ## Identifier les principales fonctionnalités
 
-* Se connecter ou par API google
-* Créer un compte 
-* Visiter l'application
-* Réinitialiser son mot de passe
-* Rentrer un produit dans la BDD
-* Faire sortir le produit si l'utilisateur le demande
-* Analyser le produit
-* Rechercher un produit
-* Détecter un produit non souhaiter
-* Mettre un avis sur ce produit
-* Géolocaliser le produit rechercher 
-* Créer un formulaire pour prendre contact
-* Conseiller nutrition
-* Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour
-* Le respect de l'environnement 
+### En tant que visiteur : 
+> Rechercher un produit
+> Créer un compte
+> Recevoir des conseils de nutrition en mode demo 
+> Envoyer un mail
+> Contacter avec un formulaire pour prendre contact
+> Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour 
+
+### En tant que client : 
+> Se connecter par son mail ou par API google
+> Créer un compte
+> Recevoir des conseils de nutritions personnalisées
+> Réinitialiser son mot de passe
+> Analyser le produit
+> Détecter un produit non souhaiter
+> Mettre un avis sur ce produit
+> Géolocaliser le produit rechercher 
+> Contacter avec un formulaire pour prendre contact
+> Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour
+
 
 
 
