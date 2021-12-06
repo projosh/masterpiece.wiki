@@ -39,6 +39,8 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 * Créer un formulaire pour prendre contact
 * Conseiller nutrition
 * Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour
+* Le respect de l'environnement 
+
 
 
 <!--A ajouter dans le "dashboard" du repistory.--> 
