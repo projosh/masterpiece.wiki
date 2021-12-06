@@ -54,7 +54,7 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 > Supprimer un compte<br/> 
 > Modifier un compte<br/> 
 > Rédiger des newsletters aux abonnés<br/>
-> Faire des sondages<br/> 
+> Faire des sondages sur les différents produits<br/> 
 
 
  
