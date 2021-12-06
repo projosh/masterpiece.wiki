@@ -26,31 +26,31 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 ## Identifier les principales fonctionnalités
 
 ### En tant que visiteur : 
-> Rechercher un produit
-> Créer un compte
-> Recevoir des conseils de nutrition en mode demo 
-> Envoyer un mail
-> Contacter avec un formulaire pour prendre contact
-> Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour 
+> Rechercher un produit<br/>
+> Créer un compte<br/>
+> Recevoir des conseils de nutrition en mode demo<br/> 
+> Envoyer un mail<br/>
+> Contacter avec un formulaire pour prendre contact<br/>
+> Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour<br/> 
 
 ### En tant que client : 
-> Se connecter par son mail ou par API google
-> Créer un compte
-> Recevoir des conseils de nutritions personnalisées
-> Réinitialiser son mot de passe
-> Analyser le produit
-> Détecter un produit non souhaiter
-> Mettre un avis sur ce produit
-> Géolocaliser le produit rechercher 
-> Contacter avec un formulaire pour prendre contact
-> Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour
+> Se connecter par son mail ou par API google<br/>
+> Créer un compte<br/>
+> Recevoir des conseils de nutritions personnalisées<br/>
+> Réinitialiser son mot de passe<br/>
+> Analyser le produit<br/>
+> Détecter un produit non souhaiter<br/>
+> Mettre un avis sur ce produit<br/>
+> Géolocaliser le produit rechercher<br/> 
+> Contacter avec un formulaire pour prendre contact<br/>
+> Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour<br/>
 
 ### En tant que admin: 
-> Ajouter un produit
-> Réinitialiser les mots de passes perdues de client
-> Supprimer un compte 
-> Envoyer des newsletters aux abonnés
-> Faire des sondages 
+> Ajouter un produit<br/>
+> Réinitialiser les mots de passes perdues de client<br/>
+> Supprimer un compte<br/> 
+> Envoyer des newsletters aux abonnés<br/>
+> Faire des sondages<br/> 
 
 
  
