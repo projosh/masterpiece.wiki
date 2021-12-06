@@ -2,27 +2,26 @@
 
 ## Pitch du projet 
 Identifier des produits pour des personnes qui 
-ont un régime particulier ou une allergie.En scannant son qr code 
-ou en utilisant les API de différents sources ou par les consommateurs.
+ont un régime particulier ou une allergie. En tapant le nom du produits ou en utilisant les API de différents sources.
 Utile pour ceux qui ont un régime particulier ou allergique, les utilisateurs 
 seront aussi acteur puisqu'il pourront interagir avec une communauté et aider 
 à alimenter la source. 
 
 
-
-Quoi (problème) pour qui (utilisateurs) comment (solution)
+<!--Quoi (problème) pour qui (utilisateurs) comment (solution)
 quoi (besoin) pour qui (rôle) comment (réponse aux besoins)
-objectifs : réaliser tout ça en quelques phrases synthétique (4/5 phrases)
+objectifs : réaliser tout ça en quelques phrases synthétique (4/5 phrases)-->
+
 
 ## Les utilisateurs de mon application 
-Détailler les "qui", les rôles , qui fait quoi de mon application.
+<!--Détailler les "qui", les rôles , qui fait quoi de mon application.
 Administrateur, modifier, supprimer n'importe quelle donnée.
 
-Les consommateurs des différents produits, différents rôles visiteur, clients et admin.
+Les consommateurs des différents produits, différents rôles visiteur, clients et admin.-->
 
-Visiteur : Pour chercher une information par curiosité
-Le clients : il a déjà un compte et à peaufiner son profil et ses préférences.
-Admin : il peut modifier, supprimer un compte ou en cas de perte de mot de passe
+* Visiteur : Pour chercher une information par curiosité
+* Le clients : il a déjà un compte et à peaufiner son profil et ses préférences utilisateurs.
+* Admin : il peut modifier, supprimer un compte ou réinitialiser un mot de passe permet
 
 ## Identifier les principales fonctionnalités
 
@@ -38,7 +37,7 @@ Admin : il peut modifier, supprimer un compte ou en cas de perte de mot de passe
 * Géolocaliser le produit rechercher 
 * Créer un formulaire pour prendre contact
 * Conseiller nutrition
-* Rappelez des bonnes mesures d'hygiene alimentaire 5 fruits et légumes par jour
+* Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour
 
 
 A ajouter dans le "dashboard" du repistory. 
