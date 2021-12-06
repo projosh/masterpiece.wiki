@@ -30,7 +30,7 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 > Créer un compte<br/>
 > Recevoir des conseils de nutrition en mode restreint<br/> 
 > Recevoir une newsletter<br/>
-> Contacter avec un formulaire pour prendre contact<br/>
+> Abonner à une newsletter<br/>
 > Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour<br/> 
 
 ### En tant que client : 
