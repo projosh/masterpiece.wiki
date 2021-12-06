@@ -28,15 +28,17 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 ### En tant que visiteur : 
 > Rechercher un produit<br/>
 > Créer un compte<br/>
-> Recevoir des conseils de nutrition en mode demo<br/> 
-> Envoyer un mail<br/>
+> Recevoir des conseils de nutrition en mode restreint<br/> 
+> Recevoir une newsletter<br/>
 > Contacter avec un formulaire pour prendre contact<br/>
 > Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour<br/> 
 
 ### En tant que client : 
-> Se connecter par son mail ou par API google<br/>
+> Se connecter par son mail<br/>
+> Se connecter par API google<br/>
 > Créer un compte<br/>
 > Recevoir des conseils de nutritions personnalisées<br/>
+> Recevoir une newsletter<br/>
 > Réinitialiser son mot de passe<br/>
 > Analyser le produit<br/>
 > Détecter un produit non souhaiter<br/>
@@ -47,9 +49,11 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 
 ### En tant que admin: 
 > Ajouter un produit<br/>
-> Réinitialiser les mots de passes perdues de client<br/>
+> Retirer un produit<br/>
+> Réinitialiser le mot de passe perdue de client<br/>
 > Supprimer un compte<br/> 
-> Envoyer des newsletters aux abonnés<br/>
+> Modifier un compte<br/> 
+> Rédiger des newsletters aux abonnés<br/>
 > Faire des sondages<br/> 
 
 
