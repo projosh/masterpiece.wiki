@@ -45,7 +45,14 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 > Contacter avec un formulaire pour prendre contact
 > Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour
 
+### En tant que admin: 
+> Ajouter un produit
+> Réinitialiser les mots de passes perdues de client
+> Supprimer un compte 
+> Envoyer des newsletters aux abonnés
+> Faire des sondages 
 
 
+ 
 
 <!--A ajouter dans le "dashboard" du repistory.--> 
