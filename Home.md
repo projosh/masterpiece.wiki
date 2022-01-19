@@ -24,8 +24,10 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 * Admin : il peut modifier, supprimer un compte ou réinitialiser un mot de passe permet
 
 ## Identifier les principales fonctionnalités
+- Créer un compte : seulement les clients
+- s'authentifier
 
-### En tant que visiteur : 
+<!--### En tant que visiteur : 
 > Rechercher un produit<br/>
 > Créer un compte<br/>
 > Recevoir des conseils de nutrition en mode restreint<br/> 
@@ -55,7 +57,7 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 > Modifier un compte<br/> 
 > Rédiger des newsletters aux abonnés<br/>
 > Faire des sondages sur les différents produits<br/> 
-
+-->
 
  
 
