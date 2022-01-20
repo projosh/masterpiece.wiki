@@ -61,6 +61,30 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 > Faire des sondages sur les différents produits<br/> 
 -->
 
+## Cas d'utilisations
+Diagramme à produire 
+
+## Zoning
+Pas seulement réaliser les schémas/diagramme mais les expliquer à l'oral et à l'écrit
+dans le dossier projet : Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
+
+## Wireframes
+Pas seulement réaliser les schémas/diagramme mais les expliquer à l'oral et à l'écrit
+dans le dossier projet : Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
+
+## Site map
+Pas seulement réaliser les schémas/diagramme mais les expliquer à l'oral et à l'écrit
+dans le dossier projet : Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
+représentation graphique de l'ensemble des écrans de l'application avec une indication du
+parcours de l'utilisateur d'un écran à l'autre
+Autre représentation du site map : fichier XML, plan du site
+
+## Charte graphique
+- Typographie ; choix des polices avec leurs variants (italique, gras +- gras)
+- Choix des couleurs : ne pas choisir trop de couleur et ne rapport avec le public visé
+- Contraste, accessibilité
+- Iconographie, icones, images (creative commons, libre de droit)
+
  
 
 <!--A ajouter dans le "dashboard" du repistory.--> 
