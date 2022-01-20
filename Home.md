@@ -26,6 +26,8 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 ## Identifier les principales fonctionnalités
 - Créer un compte : seulement les clients
 - s'authentifier
+- Rechercher un produit
+- Retirer un produit
 
 <!--### En tant que visiteur : 
 > Rechercher un produit<br/>
