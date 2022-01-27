@@ -41,8 +41,9 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 
 ### En tant que client : 
 > Se connecter par son mail<br/>
-> Se connecter par API google<br/>
-> Créer un compte<br/>
+> Rechercher un produit<br/>
+
+<!--
 > Recevoir des conseils de nutritions personnalisées<br/>
 > Recevoir une newsletter<br/>
 > Réinitialiser son mot de passe<br/>
@@ -51,7 +52,7 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 > Mettre un avis sur ce produit<br/>
 > Géolocaliser le produit rechercher<br/> 
 > Contacter l'admin avec un formulaire <br/>
-> Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour<br/>
+> Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour<br/>-->
 
 ### En tant que admin: 
 > Ajouter un produit<br/>
