@@ -41,6 +41,7 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 
 ### En tant que client : 
 > Se connecter par son mail<br/>
+> Réinitialiser son mot de passe<br/>
 > Rechercher un produit<br/>
 
 <!--
