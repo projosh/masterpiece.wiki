@@ -31,12 +31,13 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 
 
 ### En tant que visiteur : 
-> Rechercher un produit<br/>
 > Créer un compte<br/>
+<!--
+> Rechercher un produit<br/>
 > Recevoir des conseils de nutrition en mode restreint<br/> 
 > Recevoir une newsletter<br/>
 > Abonner à une newsletter<br/>
-> Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour<br/> 
+> Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour<br/>-->
 
 ### En tant que client : 
 > Se connecter par son mail<br/>
