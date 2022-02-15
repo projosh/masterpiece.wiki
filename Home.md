@@ -32,17 +32,18 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 
 ### En tant que visiteur : 
 > Créer un compte<br/>
+> Inscription à une newsletter<br/>
 <!--
 > Rechercher un produit<br/>
 > Recevoir des conseils de nutrition en mode restreint<br/> 
 > Recevoir une newsletter<br/>
-> Abonner à une newsletter<br/>
 > Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour<br/>-->
 
 ### En tant que client : 
 > Se connecter par son mail<br/>
 > Réinitialiser son mot de passe<br/>
 > Rechercher un produit<br/>
+> Inscription à une newsletter<br/>
 
 <!--
 > Recevoir des conseils de nutritions personnalisées<br/>
@@ -60,6 +61,7 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 > Ajouter un produit<br/>
 > Retirer un produit<br/>
 > Réinitialiser le mot de passe perdue de client<br/>
+> Rédiger des newsletters aux abonnés<br/>
 <!--
 > Supprimer un compte<br/> 
 > Modifier un compte<br/> 
