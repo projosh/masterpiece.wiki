@@ -44,14 +44,12 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 > Réinitialiser son mot de passe<br/>
 > Rechercher un produit<br/>
 > Inscription à une newsletter<br/>
+> Mettre un avis sur ce produit<br/>
 
 <!--
 > Recevoir des conseils de nutritions personnalisées<br/>
-> Recevoir une newsletter<br/>
-> Réinitialiser son mot de passe<br/>
 > Analyser le produit<br/>
 > Détecter un produit non souhaiter<br/>
-> Mettre un avis sur ce produit<br/>
 > Géolocaliser le produit rechercher<br/> 
 > Contacter l'admin avec un formulaire <br/>
 > Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour<br/>
@@ -60,11 +58,11 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 ### En tant que admin: 
 > Ajouter un produit<br/>
 > Retirer un produit<br/>
+> Modifier un compte<br/> 
+> Supprimer un compte<br/> 
 > Réinitialiser le mot de passe perdue de client<br/>
 > Rédiger des newsletters aux abonnés<br/>
 <!--
-> Supprimer un compte<br/> 
-> Modifier un compte<br/> 
 > Rédiger des newsletters aux abonnés<br/>
 > Faire des sondages sur les différents produits<br/> -->
 
