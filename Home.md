@@ -58,10 +58,10 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 ### En tant que admin: 
 > Ajouter un produit<br/>
 > Retirer un produit<br/>
-> Supprimer un compte<br/> 
 > Réinitialiser le mot de passe perdue de client<br/>
 > Rédiger des newsletters aux abonnés<br/>
 <!--
+> Supprimer un compte<br/>
 > Rédiger des newsletters aux abonnés<br/>
 > Faire des sondages sur les différents produits<br/> -->
 
