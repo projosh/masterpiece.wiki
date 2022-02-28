@@ -26,7 +26,9 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 ## Identifier les principales fonctionnalités
 - Créer un compte : seulement les clients
 - s'authentifier par son mail/API google
-- Rechercher un produit
+- Connaitre la composition d'un produit
+- Identifier les allergènes 
+_ Personnaliser son espace client
 
 
 
