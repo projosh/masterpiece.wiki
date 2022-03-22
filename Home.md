@@ -31,9 +31,9 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 - Personnaliser son espace client
 
 ### En tant que visiteur : 
-> Créer un compte<br/>
-> Inscription à une newsletter<br/>
-> Recevoir une newsletter<br/>
+> US Créer un compte<br/>
+> US Inscription à une newsletter<br/>
+> US Recevoir une newsletter<br/>
 > Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour<br/>
 > Recevoir des conseils de nutrition en mode restreint<br/> 
 
@@ -42,12 +42,12 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 -->
 
 ### En tant que client : 
-> Se connecter par son mail<br/>
-> Réinitialiser son mot de passe<br/>
-> Rechercher un produit<br/>
+> US Se connecter par son mail<br/>
+> US Réinitialiser son mot de passe<br/>
+> US Rechercher un produit<br/>
 > Analyser le produit<br/>
-> Inscription à une newsletter<br/>
-> Mettre un avis sur ce produit<br/>
+> US Inscription à une newsletter<br/>
+> US Mettre un avis sur ce produit<br/>
 > Recevoir des conseils de nutritions personnalisées<br/>
 > Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour<br/>
 > Détecter un produit non souhaiter<br/>
@@ -59,10 +59,10 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 -->
 
 ### En tant que admin: 
-> Ajouter un produit<br/>
-> Retirer un produit<br/>
-> Réinitialiser le mot de passe perdue de client<br/>
-> Envoyer des newsletters aux abonnés<br/>
+> US Ajouter un produit<br/>
+> US Retirer un produit<br/>
+> US Réinitialiser le mot de passe perdue de client<br/>
+> US Envoyer des newsletters aux abonnés<br/>
 <!--
 
 > Supprimer un compte<br/>
