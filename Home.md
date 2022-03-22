@@ -2,10 +2,10 @@
 
 ## Pitch du projet 
 Identifier des produits pour des personnes qui 
-ont un régime particulier ou une allergie. En tapant le nom du produits ou en utilisant les API de différents sources.
+ont un régime particulier ou une allergie. En tapant le nom du produits, en scannant le code barre ou en utilisant les API de différents sources.
 Utile pour ceux qui ont un régime particulier ou allergique, les utilisateurs 
 seront aussi acteur puisqu'il pourront interagir avec une communauté et aider 
-à alimenter la source. Tout en respectant l'environnement. 
+à alimenter la source. Tout en respectant l'ecoconception 
 
 
 <!--Quoi (problème) pour qui (utilisateurs) comment (solution)
@@ -28,41 +28,43 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 - s'authentifier par son mail/API google
 - Connaitre la composition d'un produit
 - Identifier les allergènes 
-_ Personnaliser son espace client
-
-
+- Personnaliser son espace client
 
 ### En tant que visiteur : 
 > Créer un compte<br/>
 > Inscription à une newsletter<br/>
+> Recevoir une newsletter<br/>
+> Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour<br/>
+> Recevoir des conseils de nutrition en mode restreint<br/> 
+
 <!--
 > Rechercher un produit<br/>
-> Recevoir des conseils de nutrition en mode restreint<br/> 
-> Recevoir une newsletter<br/>
-> Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour<br/>-->
+-->
 
 ### En tant que client : 
 > Se connecter par son mail<br/>
 > Réinitialiser son mot de passe<br/>
 > Rechercher un produit<br/>
+> Analyser le produit<br/>
 > Inscription à une newsletter<br/>
 > Mettre un avis sur ce produit<br/>
-
-<!--
 > Recevoir des conseils de nutritions personnalisées<br/>
-> Analyser le produit<br/>
-> Détecter un produit non souhaiter<br/>
-> Géolocaliser le produit rechercher<br/> 
-> Contacter l'admin avec un formulaire <br/>
 > Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour<br/>
+> Détecter un produit non souhaiter<br/>
+> Contacter l'admin avec un formulaire <br/>
+
+<!-- 
+> Contacter l'admin avec un formulaire <br/>
+> Géolocaliser le produit rechercher<br/>
 -->
 
 ### En tant que admin: 
 > Ajouter un produit<br/>
 > Retirer un produit<br/>
 > Réinitialiser le mot de passe perdue de client<br/>
+> Envoyer des newsletters aux abonnés<br/>
 <!--
-> Rédiger des newsletters aux abonnés<br/>
+
 > Supprimer un compte<br/>
 > Rédiger des newsletters aux abonnés<br/>
 > Faire des sondages sur les différents produits<br/> -->
