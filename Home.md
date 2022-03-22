@@ -34,8 +34,8 @@ Les consommateurs des différents produits, différents rôles visiteur, clients
 > US Créer un compte<br/>
 > US Inscription à une newsletter<br/>
 > US Recevoir une newsletter<br/>
-> Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour<br/>
-> Recevoir des conseils de nutrition en mode restreint<br/> 
+> US Rappelez des bonnes mesures d'hygiène alimentaire 5 fruits et légumes par jour<br/>
+> US Recevoir des conseils de nutrition en mode restreint<br/> 
 
 <!--
 > Rechercher un produit<br/>
